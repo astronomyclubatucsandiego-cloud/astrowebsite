@@ -8,9 +8,9 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@fontsource/lato": "^5.3.0",
-    "@fontsource/playfair-display": "^5.3.0",
-    "astro": "^7.0.6",
+    "@fontsource/lato": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1",
+    "astro": "^7.5.0",
     "astronomy-engine": "^2.1.19"
   }
 }
